@@ -147,7 +147,7 @@ This project is developed for educational and analytical purposes only. The tech
 
 ## 👨‍💻 Author
 
-**Naveen Rajput**
+**Naveen Kumar**
 
 BBA – Finance & Marketing Analytics
 
